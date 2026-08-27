@@ -5,7 +5,7 @@
 <br>
 
 - 🎓 Ingeniería en TIC con especialidad en Inteligencia Artificial (titulación Nov 2026)
-- 🧠 Calificación 100/100 en Inteligencia Artificial y Visión Artificial
+- 🧠 Inteligencia Artificial y Visión Artificial
 - 🔭 Enfocada en Python, automatización de procesos y análisis de datos
 - 🌱 En formación continua en Ciencia de Datos y Machine Learning aplicado
 - 📫 Contáctame: arelivaladez0@gmail.com
